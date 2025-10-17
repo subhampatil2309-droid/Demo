@@ -1,0 +1,5 @@
+int a=20,b=90,c=29
+
+ int z=a+b+c
+
+printf(z)
